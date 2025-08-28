@@ -1,0 +1,40 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+*.egg-info/
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Outputs / artifacts
+*.mp4
+*.avi
+*.mov
+*.csv
+*.md.html
+
+# Model weights / checkpoints
+*.pth
+*.pt
+*.onnx
+
+# Test videos & local data
+test/*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# rf-detr source if you use pip instead of submodule
+phone-usage-detector/rf-detr/
